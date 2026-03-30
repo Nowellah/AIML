@@ -1,0 +1,59 @@
+Machine learning:
+its a subset of Artificial intelligence
+systems learn patterns from data,
+improves performance automatically,
+no explicit rule programming required
+
+Traditional programming vs ML
+ Traditional: data + Rules > output
+ ML:  data + Output  > Model [models learn decision boundaries]
+
+ML workflow
+data
+model (learning model)***
+training***
+evaluation
+deployment
+
+Types of ML
+supervised learning
+training data
+ 	has an input(labeled data) and an output
+test data
+unsupervised learning
+it has unlabeled data
+reinforcement learning
+   -intelligent agent based learning
+
+key terminology
+feature(input variable) [feature engineering]
+label-tags (output)
+training set
+test set - we use it to evaluate
+
+overfitting vs underfitting
+overfitting- learns noise
+underfitting - too simple model
+goal: balance bias and variance (solution to overfitting)
+
+Algorithms in ML
+-linear regression - used for continuous predictions
+-logistical regression - used for classification, outputs probability, uses  sigmoid function
+-decision trees - tree structure model, easy to interpret, handle non linear data
+-K-Nearest Neighbors - distance based classification
+
+model evaluation
+accuracy
+precision & recall
+
+
+ML Workflow
+define the problem
+collect data
+EDA - exploratory data analysis
+data cleaning & preprocessing
+feature engineering
+model training & evaluation
+deployment & monitoring
+
+linear regression: y1 =
